@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+</head>
+<style>
+    h1{
+        color : lightcoral;
+        font-weight: bold;
+        text-align: center;
+    }
+    p{
+        text-align: center;
+        font-size: large;
+    }
+    .div1{
+        display: flex;
+        text-align: center;
+        padding: 50px;
+        font-size: 20px;
+        border: solid 1px lightcoral;
+        width:100%;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+    }
+    button{
+        background-color: lightcoral;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        margin-top: 10px;
+        padding: 10px;
+        font-size: 25px;
+        border-radius: 10px;
+    }
+</style>
+<body>
+    <h1>Tip Calculator</h1>
+    <p>Enter the bill amount and tip percentage to calculate the total</p>
+    <div class="div1">
+    <form>
+        <label for="billAmount">Bill Amount:</label>
+        <input type="number" id="billAmount" name="billAmount" required>
+        <br>
+        <label for="tipPercentage">Tip Percentage:</label>
+        <input type="number" id="tipPercentage" name="tipPercentage" required>
+        <br>
+        <h2>Total: <spna id="result"></spna></h2>
+        <button type="button" onclick="Calculate()">Calculate</button>
+    </form>
+    </div>
+    <script src="./index.js"></script>
+
+    
+</body>
+</html>
